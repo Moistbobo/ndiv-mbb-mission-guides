@@ -4,8 +4,8 @@ import json, os, re, sys
 from html.parser import HTMLParser
 HERE = os.path.dirname(os.path.abspath(__file__))
 STRINGS = json.load(open(os.path.join(HERE, "strings.json"), encoding="utf8"))
-CSS = """.langs{display:flex;gap:2px;margin-left:18px}.langs button{font:600 14px system-ui,sans-serif;color:inherit;opacity:.65;background:none;border:1px solid transparent;border-radius:6px;padding:4px 9px;cursor:pointer}
-.langs button[aria-pressed=true]{opacity:1;border-color:currentColor}main>.langs{justify-content:flex-end;margin:0 0 12px}
+CSS = """.langs{display:flex;margin-left:18px}main>.langs{justify-content:flex-end;margin:0 0 12px}
+.langs select{font:600 15px system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--dim) 55%,transparent);border-radius:8px;padding:5px 8px;cursor:pointer}
 :root:lang(zh-Hans){--d:"Barlow Condensed","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--b:Barlow,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
 :root:lang(zh-Hant){--d:"Barlow Condensed","Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif;--b:Barlow,"Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif}
 :root:lang(ja){--d:"Barlow Condensed","Yu Gothic UI",Meiryo,"Hiragino Sans","Noto Sans CJK JP",sans-serif;--b:Barlow,"Yu Gothic UI",Meiryo,"Hiragino Sans","Noto Sans CJK JP",sans-serif}
