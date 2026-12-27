@@ -1,7 +1,7 @@
-# NDIV mission guides
+# NDIV MBB mission guides
 
-Walkthroughs for custom NDIV missions, served with GitHub Pages: https://moistbobo.github.io/ndiv-guides/
+Walkthroughs for custom NDIV missions, served with GitHub Pages: https://moistbobo.github.io/ndiv-mbb-mission-guides/
 
-- [Bus to Sahur](https://moistbobo.github.io/ndiv-guides/bus-to-sahur/), Side A and Side B (full spoilers)
+- [Bus to Sahur](https://moistbobo.github.io/ndiv-mbb-mission-guides/bus-to-sahur/), Side A and Side B (full spoilers)
 
 The F-15 model shown in Side B is by EXcalibur117, used with permission.
