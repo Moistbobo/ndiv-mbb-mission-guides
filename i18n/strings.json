@@ -265,5 +265,16 @@
 "That is the whole troubleshooting guide.": ["故障排除指南到此为止。", "故障排除指南到此為止。", "トラブルシューティングは以上です。"],
 "The UNKNOWN pilots' machine. F-15 model by": ["不明驾驶员的机体。F-15 模型作者", "不明駕駛員的機體。F-15 模型作者", "所属不明パイロットの機体。F-15モデル制作："],
 "EXcalibur117": ["EXcalibur117", "EXcalibur117", "EXcalibur117"],
-", used with permission": ["，经授权使用", "，經授權使用", "（許可を得て使用）"]
+", used with permission": ["，经授权使用", "，經授權使用", "（許可を得て使用）"],
+"Story so far": ["目前的剧情", "目前的劇情", "これまでの物語"],
+"Missions completed:": ["已完成任务：", "已完成任務：", "クリアしたミッション："],
+"Completed": ["已完成", "已完成", "クリア済み"],
+"Bus to Sahur, Side A": ["开往萨胡尔的巴士 A 面", "開往薩胡爾的巴士 A 面", "サフール行きのバス A面"],
+"Bus to Sahur, Side B: Rogue Eagles": ["开往萨胡尔的巴士 B 面：叛逆之鹰", "開往薩胡爾的巴士 B 面：叛逆之鷹", "サフール行きのバス B面：ローグ・イーグルス"],
+"The pilot from the Best Buy parking lot is sent to find a stranded bus.": ["在 Best Buy 停车场作战过的那名驾驶员，受命去寻找一辆抛锚的巴士。", "在 Best Buy 停車場作戰過的那名駕駛員，受命去尋找一輛拋錨的巴士。", "Best Buyの駐車場で戦ったパイロットが、立ち往生したバスの捜索に向かう。"],
+"The bus is running again, and the road to Sahur is still ahead.": ["巴士修好上路了，但通往萨胡尔的路还很长。", "巴士修好上路了，但通往薩胡爾的路還很長。", "バスは再び走り出したが、サフールへの道はまだ続く。"],
+"To be continued": ["未完待续", "未完待續", "つづく"],
+"Story so far →": ["目前的剧情 →","目前的劇情 →","これまでの物語 →"],
+"Mark as completed": ["标记为已完成","標記為已完成","クリア済みにする"],
+"NEXT MISSION →": ["下一个任务 →","下一個任務 →","次のミッション →"]
 }
