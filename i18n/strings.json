@@ -276,5 +276,7 @@
 "To be continued": ["未完待续", "未完待續", "つづく"],
 "Story so far →": ["目前的剧情 →","目前的劇情 →","これまでの物語 →"],
 "Mark as completed": ["标记为已完成","標記為已完成","クリア済みにする"],
-"NEXT MISSION →": ["下一个任务 →","下一個任務 →","次のミッション →"]
+"NEXT MISSION →": ["下一个任务 →","下一個任務 →","次のミッション →"],
+"Join the Discord": ["加入 Discord","加入 Discord","Discordに参加"],
+"Hide forever": ["永久隐藏","永久隱藏","今後表示しない"]
 }
