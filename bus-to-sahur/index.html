@@ -59,7 +59,8 @@ body{overflow-x:clip;transition:background-color .25s,color .25s}
 @keyframes from-right{from{opacity:0;transform:translateX(48px)}}@keyframes from-left{from{opacity:0;transform:translateX(-48px)}}
 main.from-right{animation:from-right .35s cubic-bezier(.2,.7,.2,1)}main.from-left{animation:from-left .35s cubic-bezier(.2,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){main.from-right,main.from-left{animation:none}body{transition:none}}
-</style></head><body><div class="tabs" role="tablist" aria-label="Mission side"><button role="tab" id="tab-a" data-side="a" aria-selected="true" aria-controls="side-a">SIDE A</button><button role="tab" id="tab-b" data-side="b" aria-selected="false" aria-controls="side-b">SIDE B</button><label for="palette">Theme <select id="palette"><option value="">Default</option><option value="melitta">Melitta Magenta</option><option value="shiori">Shiori Sage</option><option value="runnen">Runnen Ranger Green</option><option value="brick">Brick Khaki</option><option value="tyler">Tyler Tangerine</option><option value="triple-t">Triple T Timber</option></select></label></div><main id="side-a" role="tabpanel">
+.tabs a{margin-right:18px;font:600 15px var(--d);color:var(--dim);text-decoration:none}.tabs a:hover{color:var(--ink)}
+</style></head><body><div class="tabs" role="tablist" aria-label="Mission side"><a id="home" href="../" hidden>&larr; All guides</a><button role="tab" id="tab-a" data-side="a" aria-selected="true" aria-controls="side-a">SIDE A</button><button role="tab" id="tab-b" data-side="b" aria-selected="false" aria-controls="side-b">SIDE B</button><label for="palette">Theme <select id="palette"><option value="">Default</option><option value="melitta">Melitta Magenta</option><option value="shiori">Shiori Sage</option><option value="runnen">Runnen Ranger Green</option><option value="brick">Brick Khaki</option><option value="tyler">Tyler Tangerine</option><option value="triple-t">Triple T Timber</option></select></label></div><main id="side-a" role="tabpanel">
 <header><div><h1>Bus to Sahur, Side A</h1>
 <p class="dim">Mission guide with full spoilers. Drawn from the mission's own coordinates and triggers, solo numbers. Three respawns, clear weather.</p></div></header>
 <h2 id="map">The battlefield</h2>
@@ -120,5 +121,6 @@ jump.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.p
 tabs.forEach(b=>b.addEventListener("click",()=>{history.replaceState(null,"","#side-"+b.dataset.side);show(b.dataset.side,true)}));
 addEventListener("hashchange",()=>{if(/^#side-[ab]$/.test(location.hash))show(location.hash.slice(-1),true)});
 addEventListener("scroll",here,{passive:true});addEventListener("resize",here);
+document.getElementById("home").hidden=!location.hostname.endsWith("github.io");
 show(location.hash==="#side-b"?"b":"a");
 </script></body></html>
