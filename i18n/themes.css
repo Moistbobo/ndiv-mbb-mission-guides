@@ -1,0 +1,8 @@
+/* the character themes from the Bus to Sahur guide, for the pages that have no picker of their own */
+:root:root[data-palette="melitta"]{--bg:#2a0f26;--ink:#ffeafa;--dim:#c99bbf;--foe:#ff8d78;--me:#9cc4ff;--bus:#ff3fbf;--ok:#8fe0b0;--mel:#ff7ad9;--shi:#9fe0c0;color-scheme:dark}
+:root:root[data-palette="shiori"]{--bg:#dce6d5;--ink:#1f2a1f;--dim:#566750;--foe:#a3351f;--me:#245d7d;--bus:#6f9460;--ok:#2f6a2a;--mel:#5f3f9c;--shi:#2f5c39;color-scheme:light}
+:root:root[data-palette="runnen"]{--bg:#191a15;--ink:#e8e6d6;--dim:#9a9b85;--foe:#e8684f;--me:#a9c4d8;--bus:#c4a24a;--ok:#a8c47a;--mel:#c2aaf0;--shi:#b5cf8a;color-scheme:dark}
+:root:root[data-palette="brick"]{--bg:#e9e6d2;--ink:#24261a;--dim:#63674a;--foe:#9c3322;--me:#2c5f7c;--bus:#7d8a22;--ok:#3f6b2c;--mel:#63429f;--shi:#35693f;color-scheme:light}
+:root:root[data-palette="tyler"]{--bg:#fff1e0;--ink:#2b1c10;--dim:#7a604a;--foe:#b8321f;--me:#14688f;--bus:#f07c12;--ok:#35702f;--mel:#6a42b0;--shi:#2f7040;color-scheme:light}
+:root:root[data-palette="triple-t"]{--bg:#24180f;--ink:#f5e6d0;--dim:#bda385;--foe:#ff8163;--me:#8ecbe8;--bus:#d9954f;--ok:#b5d58a;--mel:#cbaaf5;--shi:#a5d8a0;color-scheme:dark}
+:root:root[data-palette]{--hi:var(--bus)}
