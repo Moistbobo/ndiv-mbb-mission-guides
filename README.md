@@ -6,7 +6,7 @@ Walkthroughs for my custom NDIV missions, served with GitHub Pages: https://mois
 - [MLUA: Bus to Sahur](https://moistbobo.github.io/ndiv-mbb-mission-guides/bus-to-sahur/), Side A and Side B (full spoilers)
 - [Flatgrass Holdout](https://moistbobo.github.io/ndiv-mbb-mission-guides/flatgrass-holdout/) (full spoilers)
 
-For a new mission, add its title card in `index.html`. An MLUA mission also gets a step in the flowchart in `story/index.html`. Keep existing `data-id` values, because players' browsers remember completed missions by them. A guide gets its completed box from a `.finish` block with the same `data-id`, and `done.js`.
+For a new mission, add its title card in `index.html`: an MLUA mission under "MLUA story guides", with a step in the flowchart in `story/index.html`, and any other mission under "Custom Mission guides". Keep existing `data-id` values, because players' browsers remember completed missions by them. A guide gets its completed box from a `.finish` block with the same `data-id`, and `done.js`.
 
 The F-15 model shown in Side B is by EXcalibur117, used with permission.
 
