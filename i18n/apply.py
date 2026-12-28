@@ -9,7 +9,10 @@ CSS = """.langs{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-l
 :root:lang(zh-Hans){--d:"Barlow Condensed","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--b:Barlow,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
 :root:lang(zh-Hant){--d:"Barlow Condensed","Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif;--b:Barlow,"Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif}
 :root:lang(ja){--d:"Barlow Condensed","Yu Gothic UI",Meiryo,"Hiragino Sans","Noto Sans CJK JP",sans-serif;--b:Barlow,"Yu Gothic UI",Meiryo,"Hiragino Sans","Noto Sans CJK JP",sans-serif}
-h1:lang(ja),h2:lang(ja),h3:lang(ja),h1:lang(zh),h2:lang(zh),h3:lang(zh){line-height:1.3}"""
+:root:lang(vi){--d:"Barlow Condensed","Segoe UI",system-ui,sans-serif;--b:Barlow,"Segoe UI",system-ui,sans-serif}
+:root:lang(ko){--d:"Barlow Condensed","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;--b:Barlow,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+:root:lang(ru),:root:lang(uk){--d:"Barlow Condensed","Segoe UI",system-ui,sans-serif;--b:Barlow,"Segoe UI",system-ui,sans-serif}
+h1:lang(ja),h2:lang(ja),h3:lang(ja),h1:lang(zh),h2:lang(zh),h3:lang(zh),h1:lang(ko),h2:lang(ko),h3:lang(ko){line-height:1.3}"""
 
 class Text(HTMLParser):
     def __init__(self): super().__init__(); self.skip, self.found = 0, []
@@ -20,7 +23,7 @@ class Text(HTMLParser):
     def handle_data(self, d):
         if not self.skip and re.search("[A-Za-z]{2}", d): self.found.append(d)
 
-assert all(len(v) == 3 and all(v) for v in STRINGS.values())
+assert all(len(v) == 13 and all(v) for v in STRINGS.values())
 for path in sys.argv[1:]:
     page = open(path, encoding="utf8").read()
     page = re.sub(r"<!--i18n-->.*?<!--/i18n-->\n?", "", page, flags=re.S)

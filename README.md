@@ -12,4 +12,4 @@ The F-15 model shown in Side B is by EXcalibur117, used with permission.
 
 ## Updating
 
-After replacing a page, run `python i18n/apply.py bus-to-sahur/index.html doorbusters/index.html flatgrass-holdout/index.html index.html story/index.html`. It adds the language and theme dropdowns and lists any text that still needs a translation in `i18n/strings.json` (Simplified Chinese, Traditional Chinese, Japanese).
+After replacing a page, run `python i18n/apply.py bus-to-sahur/index.html doorbusters/index.html flatgrass-holdout/index.html index.html story/index.html`. It adds the language and theme dropdowns and lists any text that still needs a translation in `i18n/strings.json`. Each entry holds 13 translations in this order: Simplified Chinese, Traditional Chinese, Japanese, Vietnamese, German, Spanish, French (France), Canadian French, Korean, Polish, Brazilian Portuguese, Russian, Ukrainian. This matches the enabled languages of `ndiv-localisation-automation` (Latin is disabled there and is not included), plus an extra Simplified Chinese guide translation.
